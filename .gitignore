@@ -117,3 +117,6 @@ dist
 
 # Release publisher artifacts
 .release/
+
+# CodeGraph files
+.codegraph
